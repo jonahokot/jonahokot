@@ -11,7 +11,7 @@
 <!--START_SECTION:comicstrip-->
 <p align="center">
  <a href="https://xkcd.com/">
- <img src="https://imgs.xkcd.com/comics/leap_seconds.png" />
+ <img src="https://imgs.xkcd.com/comics/full_control.png" />
 </a>
 </p>
 <!--END_SECTION:comicstrip-->
